@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jabir Social Research</title>
+  <style>
+    :root{--bg:#050912;--card:#0c1423;--line:rgba(56,225,255,.18);--text:#eaf6ff;--muted:#9fb3c8;--cyan:#38E1FF;--green:#54FFB4}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at top,#10203a,var(--bg) 55%);color:var(--text);line-height:1.6}
+    main{max-width:980px;margin:0 auto;padding:40px 20px 64px} .card{background:rgba(12,20,35,.86);border:1px solid var(--line);border-radius:20px;padding:28px;margin:18px 0}
+    h1{margin:.1em 0;font-size:clamp(2rem,4vw,3rem)} h2{margin-top:0;font-size:1.25rem} p,li{color:#dcecf8}
+    .eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem} .muted{color:var(--muted)}
+    a{color:var(--cyan)} .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--text);background:rgba(255,255,255,.03)}
+    .btn.primary{background:rgba(84,255,180,.12);border-color:rgba(84,255,180,.35)} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(56,225,255,.1);border:1px solid rgba(56,225,255,.2);font-size:.82rem;color:#dff8ff;margin:0 6px 6px 0}
+    code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="eyebrow">Jabir Social</div>
+    <h1>Jabir Social Research</h1>
+    <p>A local-first desktop and lightweight web console for authorized social research and TikTok account workflows. It uses official TikTok APIs, stores credentials in Windows Credential Manager, and requires a separate explicit approval before every external write action.</p>
+    <div>
+      <span class="pill">Login Kit</span><span class="pill">Content Posting API</span><span class="pill">Display API</span><span class="pill">Approval-gated writes</span><span class="pill">Local-first</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="./terms-of-service.html">Terms of Service</a>
+      <a class="btn" href="./privacy-policy.html">Privacy Policy</a>
+      <a class="btn" href="https://github.com/Khaleelu9/jabir-social">Source Repository</a>
+    </div>
+    <p class="muted"><strong>Public URL note:</strong> This GitHub Pages site is prepared for legal/public portal URLs at <code>https://khaleelu9.github.io/jabir-social/</code>. Publishing/deployment requires your explicit approval (push/deploy/GitHub Pages settings). The functional TikTok web console runs locally from the repository using <code>python jarvis_web.py</code> and shares the same secure backend as the desktop/CLI.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>What it does</h2><ul><li>Connect TikTok through official OAuth (Login Kit).</li><li>Show authorized profile, stats, and video list.</li><li>Prepare draft/direct post workflows with approval gates.</li><li>Report unsupported features honestly.</li></ul></div>
+    <div class="card"><h2>Security</h2><ul><li>No TikTok password collected by the app.</li><li>Tokens/client secrets in Windows Credential Manager.</li><li>Single-use approval before every external write.</li><li>No secrets in logs/UI/docs.</li></ul></div>
+  </div>
+
+  <div class="card">
+    <h2>Local Web Console</h2>
+    <p>The full web console is included in the repository as <code>jarvis_web.py</code> + <code>web/</code>. It is local-first because it uses the secure local backend and Windows Credential Manager. Run locally:</p>
+    <p><code>python jarvis_web.py</code> then open <code>http://127.0.0.1:8787</code>.</p>
+    <p class="muted">This public page provides portal/legal URLs and project information. It does not expose live TikTok credentials or perform account actions.</p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Operated by Jabir Social. For privacy or terms questions, use the project contact channel maintained by the operator of the published repository/deployment.</p>
+  </div>
+</main>
+</body>
+</html>

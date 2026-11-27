@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Jabir Social Research</title>
+  <style>
+    :root { --bg:#f7fafc; --card:#ffffff; --text:#16202e; --muted:#5b6475; --line:#dbe5ef; --accent:#0b7285; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin:0; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width: 860px; margin: 40px auto; padding: 0 20px 48px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 8px 30px rgba(16,32,46,.04); }
+    h1 { margin:0 0 8px; font-size:2rem; } h2 { font-size:1.2rem; margin-top:1.8rem; }
+    p, li { font-size:1rem; } .meta { color:var(--muted); font-size:.95rem; margin-bottom:1.2rem; }
+    .notice { background:#eef9fb; border-left:4px solid var(--accent); padding:12px 14px; border-radius:8px; }
+    table { width:100%; border-collapse:collapse; margin:12px 0; } th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+    th { background:#f3f8fb; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+<main><div class="card">
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Application:</strong> Jabir Social Research &middot; <strong>Operator:</strong> Jabir Social &middot; <strong>Effective date:</strong> 2026-11-27 &middot; <strong>Version:</strong> 1.1</p>
+
+  <div class="notice"><strong>Summary:</strong> Jabir Social Research is a local-first app. It accesses TikTok data only through official authorization and approved scopes, stores OAuth tokens/client secrets in Windows Credential Manager, and may store local research/app data on the operator's device. It does not claim that data is never stored.</div>
+
+  <h2>1. What information Jabir accesses</h2>
+  <p>When you connect TikTok and grant scopes, Jabir Social Research may access information authorized by TikTok, including:</p>
+  <table>
+    <tr><th>Category</th><th>Examples</th><th>Purpose</th></tr>
+    <tr><td>Basic/profile info</td><td>Open ID, display name, avatar URL, username, bio, profile link, verification status (scope-dependent)</td><td>Show authorized account identity and profile details.</td></tr>
+    <tr><td>Account statistics</td><td>Follower, following, likes, video counts; public video metrics available through authorized APIs</td><td>Display available account stats and analytics.</td></tr>
+    <tr><td>Video information</td><td>Video ID, title/description, create time, duration, cover/embed/share links, public counts returned by API</td><td>Show the user's video list and research/management context.</td></tr>
+    <tr><td>Posting information</td><td>Local video file you select, caption, privacy setting, creator/posting options, publish status</td><td>Prepare, preview, and submit draft/direct post workflows after explicit approval.</td></tr>
+    <tr><td>Technical/auth data</td><td>OAuth access token, refresh token, token expiry, granted scopes, client key/secret used for the configured app</td><td>Maintain authorized API access and perform approved actions.</td></tr>
+  </table>
+
+  <h2>2. TikTok profile, video, and statistics access</h2>
+  <p>Profile, video, and stats access depends on the scopes you grant and what TikTok makes available. Jabir requests only scopes needed for the implemented features. The app displays capabilities based on granted scopes and documented endpoints. If a scope or endpoint is not available, the app reports it as unavailable or limited.</p>
+
+  <h2>3. OAuth access and refresh tokens</h2>
+  <p>Jabir uses TikTok's official OAuth/Login Kit flow. OAuth access and refresh tokens are obtained after you authorize the app in TikTok. Refresh tokens may be used to obtain new access tokens when needed. The app does not ask for your TikTok password and does not intentionally log access tokens, refresh tokens, client secrets, or authorization codes.</p>
+
+  <h2>4. Secure storage</h2>
+  <p>Sensitive credentials are stored locally in Windows Credential Manager, including TikTok OAuth token records and TikTok client credentials used by the local app. Approval records for external write actions are also stored locally as short-lived, single-use records. Local app configuration and workspace files may be stored on disk in the project/workspace directories.</p>
+
+  <h2>5. How information is processed and displayed</h2>
+  <p>Information is processed locally by the app to render status, profile, stats, videos, upload previews, approval summaries, and posting status. Data sent to TikTok occurs only when needed for authorized API calls, such as OAuth, read requests, or an explicitly approved write action. The web and desktop interfaces use the same local backend/modules where practical.</p>
+
+  <h2>6. Local storage and retention</h2>
+  <p>Jabir may store data locally on the operator's device, including: OAuth tokens/client secrets in Windows Credential Manager; local config/workspace files; exports/reports/caches if generated; and temporary approval records. Retention depends on the data type: approval tokens are short-lived and single-use; local files remain until deleted by the operator; credentials remain until disconnected/deleted or replaced.</p>
+
+  <h2>7. Deletion, disconnecting, and revoking authorization</h2>
+  <p>You can disconnect local TikTok credentials from the machine, which removes locally stored TikTok credentials from Windows Credential Manager. You can also perform an approved server-side revoke action where supported by TikTok's API to disconnect the app from the TikTok account. You may delete local exports, reports, caches, and project files manually from your device. Revoking/disconnecting prevents future authorized access until you reconnect.</p>
+
+  <h2>8. Third-party APIs and services</h2>
+  <p>Jabir Social Research interacts with third-party services as needed for its features, primarily TikTok official APIs (Login Kit, Display API, Content Posting API). If you use YouTube or other integrations in the same project, those integrations have their own authorized flows and data handling. Third-party services process data under their own terms and privacy policies.</p>
+
+  <h2>9. Security practices</h2>
+  <p>Security practices include using official OAuth flows, storing secrets in Windows Credential Manager, avoiding intentional logging of secrets/tokens, requiring separate explicit single-use approval before every external write action, and validating callback/state/PKCE during OAuth. No system can be guaranteed perfectly secure; you should also protect your device, OS account, and local files.</p>
+
+  <h2>10. User rights and contact</h2>
+  <p>Because Jabir Social Research is local-first, most data is under the operator's control on the local device and in the connected TikTok account. You may request access, correction, deletion, or disconnection by managing your local data and TikTok account authorization. For privacy questions or requests, contact the operator through the project contact channel maintained by the operator of the repository or deployment where this app is distributed. No registered company, physical address, or separate legal entity is claimed by this document.</p>
+
+  <p class="meta">This policy describes the current local-first Jabir Social Research application and may be updated when the app's behavior or deployment changes.</p>
+</div></main>
+</body>
+</html>

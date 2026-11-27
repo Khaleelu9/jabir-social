@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service — Jabir Social Research</title>
+  <style>
+    :root { --bg:#f7fafc; --card:#ffffff; --text:#16202e; --muted:#5b6475; --line:#dbe5ef; --accent:#0b7285; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin:0; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width: 860px; margin: 40px auto; padding: 0 20px 48px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 8px 30px rgba(16,32,46,.04); }
+    h1 { margin:0 0 8px; font-size:2rem; } h2 { font-size:1.2rem; margin-top:1.8rem; }
+    p, li { font-size:1rem; } .meta { color:var(--muted); font-size:.95rem; margin-bottom:1.2rem; }
+    .notice { background:#eef9fb; border-left:4px solid var(--accent); padding:12px 14px; border-radius:8px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+<main><div class="card">
+  <h1>Terms of Service</h1>
+  <p class="meta"><strong>Application:</strong> Jabir Social Research &middot; <strong>Operator:</strong> Jabir Social &middot; <strong>Effective date:</strong> 2026-11-27 &middot; <strong>Version:</strong> 1.1</p>
+
+  <div class="notice"><strong>Summary:</strong> Jabir Social Research is a local-first research and publishing console operated by Jabir Social. It connects to TikTok only through official authorization, and it requires a separate explicit approval before every external write action.</div>
+
+  <h2>1. What Jabir Social Research does</h2>
+  <p>Jabir Social Research is a local desktop/web console used to research and manage the operator's own social media workflows. For TikTok, it uses official TikTok APIs to let an authorized user connect an account, view authorized profile information, view available account statistics, list the account's videos, prepare video uploads, and perform draft upload or direct publish workflows only after explicit approval. The app also clearly reports unsupported or unavailable features instead of pretending they work.</p>
+
+  <h2>2. Who can use it</h2>
+  <p>The current application is intended for the operator's own account and authorized testing/use. You may use it only if you have the right to access the connected account, the content you upload, and any data you process. If you use the app on behalf of another person or organization, you are responsible for having the necessary authority.</p>
+
+  <h2>3. TikTok account connection and official authorization</h2>
+  <p>TikTok connections are made through TikTok's official Login Kit/OAuth flow. Jabir Social Research does not ask for your TikTok password. You authorize access in TikTok's browser flow, and the app receives only the authorization result needed to operate the authorized scopes. You can disconnect local access and, where supported, revoke app access through an approved action.</p>
+
+  <h2>4. Content uploading and publishing</h2>
+  <p>When you choose to upload or publish content, you remain responsible for the video, caption, audio, rights, permissions, and compliance with TikTok's terms, policies, and community rules. Draft upload sends content to TikTok as an inbox draft workflow where supported; direct publish submits content for posting through TikTok's Content Posting API where supported. TikTok may review, restrict, process, or reject content according to its own systems and policies.</p>
+
+  <h2>5. User approval requirements</h2>
+  <p>Jabir Social Research requires a separate, explicit approval before every external write action. The app shows the exact action being requested, including the action type, target, and relevant parameters such as file, caption, or privacy setting. An approval token is single-use, time-limited, and bound to the exact request. Read-only actions do not require write approval, but they still depend on authorized scopes and platform availability.</p>
+
+  <h2>6. User responsibilities</h2>
+  <ul>
+    <li>Use the app only for lawful, authorized purposes.</li>
+    <li>Do not upload or publish content you do not have rights to use.</li>
+    <li>Review the exact approval summary before executing any external write action.</li>
+    <li>Protect your device, local accounts, credentials files, and exported data.</li>
+    <li>Comply with TikTok and any other third-party platform terms and policies.</li>
+  </ul>
+
+  <h2>7. Third-party platform dependencies</h2>
+  <p>Jabir Social Research depends on third-party services including TikTok APIs, OAuth, and platform availability. Features may change, be rate-limited, be unavailable in Sandbox, require audit/app review, or be removed by the third party. The app may display available, limited, or unsupported capabilities based on granted scopes and documented API behavior.</p>
+
+  <h2>8. Limitations and availability</h2>
+  <p>The app is provided on an "as is" and "as available" basis. No guarantee is made that any feature will be uninterrupted, error-free, or accepted by TikTok. Analytics, video metadata, publishing options, and review states depend on what TikTok authorizes and returns. The operator may update, pause, or stop the app at any time.</p>
+
+  <h2>9. Termination and account disconnection</h2>
+  <p>You may stop using the app at any time. You can disconnect local credentials from the machine and, where supported and explicitly approved, revoke TikTok app access through the official revoke endpoint. Revoking or disconnecting may prevent future API access until you reconnect. Local files you created, such as exports or reports, remain on your device unless you delete them.</p>
+
+  <h2>10. Contact</h2>
+  <p>Jabir Social Research is operated by Jabir Social. No registered company, physical address, or separate legal entity is claimed by this document. For questions, requests, or concerns, use the project contact channel maintained by the operator of the repository or deployment where this app is distributed.</p>
+
+  <p class="meta">These terms describe the current local-first Jabir Social Research application and may be updated when the app's behavior or deployment changes.</p>
+</div></main>
+</body>
+</html>
