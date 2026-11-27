@@ -3,53 +3,250 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jabir Social Research</title>
-  <style>
-    :root{--bg:#050912;--card:#0c1423;--line:rgba(56,225,255,.18);--text:#eaf6ff;--muted:#9fb3c8;--cyan:#38E1FF;--green:#54FFB4}
-    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at top,#10203a,var(--bg) 55%);color:var(--text);line-height:1.6}
-    main{max-width:980px;margin:0 auto;padding:40px 20px 64px} .card{background:rgba(12,20,35,.86);border:1px solid var(--line);border-radius:20px;padding:28px;margin:18px 0}
-    h1{margin:.1em 0;font-size:clamp(2rem,4vw,3rem)} h2{margin-top:0;font-size:1.25rem} p,li{color:#dcecf8}
-    .eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem} .muted{color:var(--muted)}
-    a{color:var(--cyan)} .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--text);background:rgba(255,255,255,.03)}
-    .btn.primary{background:rgba(84,255,180,.12);border-color:rgba(84,255,180,.35)} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(56,225,255,.1);border:1px solid rgba(56,225,255,.2);font-size:.82rem;color:#dff8ff;margin:0 6px 6px 0}
-    code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px}
-  </style>
+  <meta name="description" content="Jabir Social Research — a local-first console for authorized TikTok research, profile insights, video listing, and approval-gated publishing workflows.">
+  <meta name="theme-color" content="#050912">
+  <title>Jabir Social Research — Local-first social research console</title>
+  <link rel="icon" href="./app-icon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="card">
-    <div class="eyebrow">Jabir Social</div>
-    <h1>Jabir Social Research</h1>
-    <p>A local-first desktop and lightweight web console for authorized social research and TikTok account workflows. It uses official TikTok APIs, stores credentials in Windows Credential Manager, and requires a separate explicit approval before every external write action.</p>
-    <div>
-      <span class="pill">Login Kit</span><span class="pill">Content Posting API</span><span class="pill">Display API</span><span class="pill">Approval-gated writes</span><span class="pill">Local-first</span>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="./" aria-label="Jabir Social Research home">
+        <img src="./app-icon.png" alt="">
+        <span>Jabir Social Research</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="primary-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#getting-started">Getting started</a></li>
+        <li><a class="nav-cta" href="#getting-started">Open console</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Local-first research console</span>
+          <h1 id="hero-title">Social research, with <span class="gradient-text">human control.</span></h1>
+          <p class="hero-lead">Jabir Social Research is a lightweight desktop and local web console for authorized TikTok account workflows — authorize through official APIs from the desktop CLI/GUI, inspect profile and video data, prepare content, and gate external writes with explicit approval. Read-only API calls are ungated and results are displayed locally.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">
+              Explore features
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#how-it-works">How it works</a>
+            <a class="btn btn-secondary" href="#security">Security</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.4 7.6-8 9-4.6-1.4-8-4-8-9V7l8-4z"/></svg>Official TikTok authorization</div>
+            <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg>Local-first architecture</div>
+            <div class="hero-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Approval before external writes</div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of the Jabir Social Research console">
+          <div class="product-frame">
+            <div class="product-frame-top">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="frame-badge">Jabir console · local</div>
+            </div>
+            <div class="product-ui">
+              <div class="ui-stat-row">
+                <div class="ui-stat"><div class="label">Connection</div><div class="value cyan">TikTok</div></div>
+                <div class="ui-stat"><div class="label">Profile</div><div class="value">Authorized</div></div>
+                <div class="ui-stat"><div class="label">Videos</div><div class="value">Listed</div></div>
+              </div>
+              <div class="ui-panel">
+                <div class="ui-panel-head"><span>Recent videos</span><span class="status-chip warn">Read-only view</span></div>
+                <div class="ui-list">
+                  <div class="ui-list-item"><span class="name">authorized video · 01</span><span class="meta">public metrics</span></div>
+                  <div class="ui-list-item"><span class="name">authorized video · 02</span><span class="meta">public metrics</span></div>
+                  <div class="ui-list-item"><span class="name">authorized video · 03</span><span class="meta">public metrics</span></div>
+                </div>
+              </div>
+              <div class="ui-approval">
+                <div class="ui-approval-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4m0 4h.01M10.3 3.9L2.6 17a2 2 0 001.7 3h15.4a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg></div>
+                <div><strong>Approval required</strong><span>Action summary shown before any external write.</span></div>
+              </div>
+            </div>
+          </div>
+          <img class="hero-icon-float" src="./app-icon.png" alt="Jabir Social Research app icon">
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <span class="eyebrow">Capabilities</span>
+        <h2 class="section-title" id="features-title">Built around what the app can honestly do.</h2>
+        <p class="section-lead">Implemented features are shown as implemented. Access depends on approved scopes and what TikTok makes available through its APIs.</p>
+        <div class="grid-3">
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 7h3a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2V9a2 2 0 012-2h3M9 11l3-3 3 3M12 8v9"/></svg></div>
+            <h3>TikTok OAuth connection</h3>
+            <p>Desktop CLI/GUI connect through TikTok Login Kit with browser authorization, state validation, and PKCE. The local web console shows connect instructions instead of starting OAuth. The app does not ask for your TikTok password.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zm0 2c-4 0-7 2-7 5v1h14v-1c0-3-3-5-7-5z"/></svg></div>
+            <h3>Authorized profile &amp; basic stats</h3>
+            <p>Show authorized profile fields and public counts from TikTok's user-info endpoint when scopes are granted; deep analytics are not implemented.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v5"/></svg></div>
+            <h3>Video listing &amp; research</h3>
+            <p>List up to 20 recent public videos per request for the authorized account, with available metadata and counts returned by TikTok; limited fields fall back or are omitted.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5M5 20h14"/></svg></div>
+            <h3>Draft &amp; direct-post workflows</h3>
+            <p>Prepare a local MP4/MOV/WEBM and choose inbox draft upload or direct publish where supported. Caption and privacy settings apply to direct publish; unaudited direct posts default to private.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.4 7.6-8 9-4.6-1.4-8-4-8-9V7l8-4zm-3 9l2 2 4-4"/></svg></div>
+            <h3>Explicit approval gate</h3>
+            <p>Each external write uses a short-lived, single-use approval token bound to the exact action, target, and parameters; one pending approval is kept per platform.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="tag tag-impl">Implemented</span>
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Honest capability reporting</h3>
+            <p>The interface shows what is unavailable or limited instead of inventing endpoints or claiming unsupported features work.</p>
+          </article>
+        </div>
+        <div class="feature-note"><strong>Planned / unsupported:</strong> deeper TikTok analytics, editing/deleting posts, collaboration invitations, and TikTok public creator/topic search are not presented as working features. They remain planned or unsupported because official access or documented endpoints are not available in this build.</div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section-sm" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <span class="eyebrow">Workflow</span>
+        <h2 class="section-title" id="how-title">A simple, reviewable flow.</h2>
+        <p class="section-lead">Read-only API calls are ungated; results are displayed locally. External writes pause for an approval step before anything is submitted.</p>
+        <div class="workflow">
+          <article class="step"><div class="step-num">01</div><h3>Connect</h3><p>From the desktop CLI/GUI, authorize your TikTok account in the official browser flow. The app validates the callback and stores credentials locally; the local web page only shows connect instructions.</p></article>
+          <article class="step"><div class="step-num">02</div><h3>Inspect</h3><p>View authorized profile fields, basic public stats, and up to 20 recent public videos.</p></article>
+          <article class="step"><div class="step-num">03</div><h3>Prepare</h3><p>Choose a local MP4/MOV/WEBM, preview file details, set caption and privacy for direct publish, then create an action plan.</p></article>
+          <article class="step"><div class="step-num">04</div><h3>Approve &amp; run</h3><p>Review the approval summary, then use the short-lived single-use token to execute a draft upload or direct publish.</p></article>
+        </div>
+        <div class="callout"><strong>Local-first by design:</strong> the desktop and local web console share the same backend modules and credential storage. This public site is an information site, not a hosted account-management console.</div>
+      </div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="section" id="security" aria-labelledby="security-title">
+      <div class="container">
+        <span class="eyebrow">Security model</span>
+        <h2 class="section-title" id="security-title">Control stays with the operator.</h2>
+        <p class="section-lead">The app uses practical safeguards without claiming perfect security or guarantees it cannot make.</p>
+        <div class="security-grid">
+          <article class="card security-item">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 14v2"/></svg></div>
+            <div><h3>Windows Credential Manager</h3><p>On Windows, OAuth tokens and client credentials are stored in the local Windows Credential Manager rather than in project files.</p></div>
+          </article>
+          <article class="card security-item">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V4h8v3M8 12h8M8 16h5"/></svg></div>
+            <div><h3>Local-first credential storage</h3><p>The functional console runs locally. Credentials are supplied locally by the operator; OAuth tokens and client secrets are redacted from UI output. The short-lived approval token is intentionally shown so you can authorize a planned write.</p></div>
+          </article>
+          <article class="card security-item">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.4 7.6-8 9-4.6-1.4-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <div><h3>Approval-gated actions</h3><p>Every external write shows an approval summary with the action, target, and parameters (long values are truncated), then requires a short-lived single-use token.</p></div>
+          </article>
+          <article class="card security-item">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 8v4m0 4h.01M10.3 3.9L2.6 17a2 2 0 001.7 3h15.4a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg></div>
+            <div><h3>Honest limitations</h3><p>No system can be guaranteed perfectly secure. Device, OS account, and local file security remain the operator's responsibility.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GETTING STARTED -->
+    <section class="section-sm" id="getting-started" aria-labelledby="start-title">
+      <div class="container">
+        <span class="eyebrow">Getting started</span>
+        <h2 class="section-title" id="start-title">Run the console locally.</h2>
+        <p class="section-lead">The functional Jabir Social Research console currently runs locally on Windows. This public website does not host account management.</p>
+        <div class="start-grid">
+          <div class="code-block">
+            <div class="code-head"><span>terminal</span><span>local machine</span></div>
+            <div class="code-body">
+              <div><span class="prompt">$</span> <span class="cmd">python jarvis_web.py</span></div>
+              <div><span class="comment"># then open in your browser</span></div>
+              <div><span class="prompt">&gt;</span> <span class="cmd">http://127.0.0.1:8787</span></div>
+            </div>
+          </div>
+          <div class="start-info">
+            <div class="card">
+              <h3>Before you begin</h3>
+              <ul>
+                <li><strong>Run from the repository root</strong> so the app can read its local configuration and modules.</li>
+                <li><strong>Use the desktop CLI/GUI to authorize TikTok;</strong> the local web console shows connect instructions and supports management workflows.</li>
+                <li><strong>Review approval prompts carefully</strong> before executing a draft upload, direct publish, or revoke.</li>
+                <li><strong>Never share tokens, client secrets, or authorization codes.</strong></li>
+              </ul>
+              <p style="margin-top:18px"><a class="btn btn-primary" href="https://github.com/Khaleelu9/jabir-social" target="_blank" rel="noopener noreferrer">View source repository</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEGAL -->
+    <section class="section-sm" id="legal" aria-labelledby="legal-title">
+      <div class="container">
+        <span class="eyebrow">Legal</span>
+        <h2 class="section-title" id="legal-title">Policies and project details.</h2>
+        <div class="legal-cards">
+          <a class="card legal-card" href="./terms-of-service.html">
+            <h3>Terms of Service</h3>
+            <p>Read the terms that describe use of Jabir Social Research, TikTok authorization, approval requirements, and responsibilities.</p>
+            <span class="arrow">Read terms →</span>
+          </a>
+          <a class="card legal-card" href="./privacy-policy.html">
+            <h3>Privacy Policy</h3>
+            <p>Read how the app handles authorized TikTok data, OAuth tokens, local storage, retention, and disconnection.</p>
+            <span class="arrow">Read privacy policy →</span>
+          </a>
+          <a class="card legal-card" href="https://github.com/Khaleelu9/jabir-social" target="_blank" rel="noopener noreferrer">
+            <h3>Source Repository</h3>
+            <p>Review the public repository for the project source, deployment workflow, and documentation.</p>
+            <span class="arrow">Open GitHub →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Jabir Social Research</strong> · Local-first social research console.</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="./terms-of-service.html">Terms</a>
+        <a href="./privacy-policy.html">Privacy</a>
+      </div>
     </div>
-    <div class="btns">
-      <a class="btn primary" href="./terms-of-service.html">Terms of Service</a>
-      <a class="btn" href="./privacy-policy.html">Privacy Policy</a>
-      <a class="btn" href="https://github.com/Khaleelu9/jabir-social">Source Repository</a>
-    </div>
-    <p class="muted"><strong>Public URL note:</strong> This GitHub Pages site is prepared for legal/public portal URLs at <code>https://khaleelu9.github.io/jabir-social/</code>. Publishing/deployment requires your explicit approval (push/deploy/GitHub Pages settings). The functional TikTok web console runs locally from the repository using <code>python jarvis_web.py</code> and shares the same secure backend as the desktop/CLI.</p>
-  </div>
-
-  <div class="grid">
-    <div class="card"><h2>What it does</h2><ul><li>Connect TikTok through official OAuth (Login Kit).</li><li>Show authorized profile, stats, and video list.</li><li>Prepare draft/direct post workflows with approval gates.</li><li>Report unsupported features honestly.</li></ul></div>
-    <div class="card"><h2>Security</h2><ul><li>No TikTok password collected by the app.</li><li>Tokens/client secrets in Windows Credential Manager.</li><li>Single-use approval before every external write.</li><li>No secrets in logs/UI/docs.</li></ul></div>
-  </div>
-
-  <div class="card">
-    <h2>Local Web Console</h2>
-    <p>The full web console is included in the repository as <code>jarvis_web.py</code> + <code>web/</code>. It is local-first because it uses the secure local backend and Windows Credential Manager. Run locally:</p>
-    <p><code>python jarvis_web.py</code> then open <code>http://127.0.0.1:8787</code>.</p>
-    <p class="muted">This public page provides portal/legal URLs and project information. It does not expose live TikTok credentials or perform account actions.</p>
-  </div>
-
-  <div class="card">
-    <h2>Contact</h2>
-    <p>Operated by Jabir Social. For privacy or terms questions, use the project contact channel maintained by the operator of the published repository/deployment.</p>
-  </div>
-</main>
+  </footer>
 </body>
 </html>
